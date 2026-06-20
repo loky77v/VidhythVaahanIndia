@@ -1,0 +1,32 @@
+home-page:
+spacing alignment
+footer-shorten
+our-service-add photo
+
+retrofitting workshop:
+spacing alignment
+quick link enhancement
+
+vvi-store:
+h2 alignment
+add quick link
+add note
+ 
+benefits:
+benefits section alignment
+hero-add photo
+
+solar-w2:
+alignment
+replace p to table
+add photos
+add button of 2w ev charging 
+
+solar-w3:
+add photo in hero
+add photos
+table alignment
+
+solar-w4:
+add photo in hero
+alignment of the p

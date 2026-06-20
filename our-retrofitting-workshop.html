@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vidyuth Vaahan India</title>
+
+  <link rel="stylesheet" href="style.css" />
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<style>
+.hero1 {
+  height: 80vh;
+  background: linear-gradient(rgba(6, 78, 59, 0.66), rgba(6, 78, 59, 0.495)),
+    url("2wheeler.jpeg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 15px;
+}
+
+.hero1-content {
+  max-width: 700px;
+  color: white;
+  animation: fadeIn 1.2s ease;
+}
+
+.hero1-content h1 {
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.hero1-content h1 span {
+  color: #22c55e;
+}
+
+.hero1-content p {
+  margin-top: 15px;
+  font-size: 18px;
+}
+/* CONTENT SECTION */
+.content {
+  margin: 50px 50px ;
+  padding: 2rem;
+  background: #f9fafb;
+}
+
+.content-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.content-container.reverse {
+  flex-direction: row-reverse;
+}
+
+.content-image img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.content-image1 img {
+  width: 90%;
+  max-width: 500px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.content-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.content-text h2 {
+  text-align: start;
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #22c55e ;
+}
+
+.content-text p {
+  text-align: start;
+  font-size: 17px;
+  line-height: 1.7;
+  color: #374151;
+}
+</style>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+    <!-- LOGO -->
+<div class="logo">
+      <a href="home.html">
+        <img src="logo.png" width="150px" height="100px" alt="Vidyuth Vaahan India Logo">
+      </a>
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html" >Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+          <a href="#" class="active">EV Services</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown-menu">
+            <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+          </ul>
+        </li>
+        <li class="dropdown1">
+          <a href="#">OUR SOLAR SERVICES</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown1-menu">
+            <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+          </ul>
+        </li>
+
+
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact-us.html" class="contact-btn">Contact</a></li>
+      </ul>
+     <div class="menu-overlay" id="menu-overlay"></div>
+      <div class="menu-toggle" id="menu-toggle">
+  <i class="fa fa-bars"></i>
+  </div>
+    </nav>
+  </header>
+
+
+
+  <!-- HERO SECTION -->
+  <section class="hero1">
+    <div class="hero1-content">
+        <a href="our-retrofitting2.jpeg"></a>
+      <h1> Our Retrofitting Workshop</h1>
+      <p>One-stop solution to “Make the Switch” from conventional vehicles to electric mobility</p>
+    
+    </div>
+  </section>
+<!--content section-->
+<!-- CONTENT SECTION 1 -->
+<section class="content">
+  <div class="content-container">
+    
+    <div class="content-image">
+      <img src="over-view.png" alt="EV Conversion Overview">
+    </div>
+
+    <div class="content-text">
+      <h2>Feasibility of EV Conversion</h2>
+      <p>
+Converting a conventional vehicle into an electric vehicle (EV) is now a practical and cost-effective option. EV retrofitting replaces the petrol or diesel engine with an electric motor and battery system, significantly reducing running and maintenance costs. Electricity is cheaper than fuel, and electric motors have fewer moving parts, resulting in lower upkeep. In addition, converted EVs produce zero tailpipe emissions, making them environmentally friendly. With improved technology and growing support for sustainable transport, EV conversion has become both economical and eco-friendly.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTENT SECTION 2 (Image on Right Side) -->
+<section class="content">
+  <div class="content-container reverse">
+    
+    <div class="content-image1">
+      <img src="smart enegry.png" alt="EV Motor System">
+    </div>
+
+    <div class="content-text">
+      <h2>Smart Energy – EV Conversion</h2>
+      <p>
+       In conventional vehicles, the internal combustion engine (ICE) generates motion by burning fuel, converting chemical energy into mechanical energy through combustion. While effective, this process produces harmful emissions, excessive heat, and noise, and relies on complex systems such as fuel tanks, exhaust systems, radiators, and gear assemblies. In contrast, Electric Vehicles (EVs) replace the engine and fuel system with an electric motor, battery pack, and motor controller, providing a cleaner, quieter, and more efficient alternative.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+        <section class="quick-links">
+            <a href="/vvi-store.html" class="card">VVI Store</a>
+            <a href="/benefits.html" class="card">Benefits of EV</a>
+            <a href="/retrofitting-options.html" class="card">Retrofitting Options</a>
+        </section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 - Logo & Contact -->
+    <div class="footer-col company">
+      <img src="logo.png" alt="Vidyuth Vaahan Logo" class="footer-logo">
+
+       <p>
+  #55, 3rd Main, Vyalikaval<br>
+  Bengaluru - 560 003<br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919940626416" >+91 99406 26416</a><br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919385266464" >+91 93852 66464</a><br>
+  <i class="fa-solid fa-envelope" ></i>
+  <a href="mailto:sales@vidyuthvaahanindia.com">
+    sales@vidyuthvaahanindia.com
+  </a>
+</p>
+    </div>
+
+    <!-- Column 2 - Quick Access -->
+    <div class="footer-col">
+      <h3>QUICK ACCESS</h3>
+      <ul>
+        <li><a href="home.html">HOME</a></li>
+        <li><a href="about-us.html">ABOUT US</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact-us.html">CONTACT US</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 - EV Services -->
+    <div class="footer-col">
+      <h3>EV Services</h3>
+      <ul>
+        <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 - Solar Services -->
+    <div class="footer-col">
+      <h3>Solar Services</h3>
+      <ul>
+       <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+      </ul>
+    </div>
+
+  </div>
+ 
+  <footer class="site-footer">
+  <div class="footer-socials">
+    <a href="https://www.facebook.com/ELECTRICVEHICLECONVERSION" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+    <!-- <a href="" class="social-icon"><i class="fab fa-x-twitter"></i></a> -->
+    <a href="https://www.youtube.com/@vidyuthvaahanindia" class="social-icon"><i class="fab fa-youtube"></i></a>
+    <!-- <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a> -->
+    <a href="" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <div class="footer-links">
+    <a href="faqs.html">FAQ's</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="T&C.html">Terms & Conditions</a>
+    <a href="disclaimer.html">Disclaimer</a>
+  </div>
+  <!-- Bottom Line -->
+  <div class="footer-bottom">
+    <span class="copyright">Copyright © 2026</span>
+    <span class="divider"><a href="home.html" > Vidyuth Vaahan India</a></span>
+    <span class="disclaimer">Designed and Developed by <a href="https://www.digiworq.com/"> Digiworq</a></span>
+  </div>
+</footer>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</footer>
+<!-- Scroll To Top Button -->
+<button id="scrollTopBtn">
+  &#9650;
+</button>
+<script src="script.js"></script>
+<style>
+/* ================================= */
+/* MOBILE RESPONSIVE (≤600px) */
+/* ================================= */
+@media (max-width: 600px) {
+
+  /* HERO SECTION */
+  .hero1 {
+    height: 40vh;
+    padding: 20px;
+  }
+
+  .hero1-content h1 {
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .hero1-content p {
+    font-size: 14px;
+    margin-top: 10px;
+  }
+
+ 
+
+
+  /* CONTENT SECTION */
+  .content {
+    margin: 20px 15px;
+    padding: 1.2rem;
+    text-align: left;
+  }
+
+  .content-container {
+    flex-direction: column;
+    gap: 20px;
+    
+  }
+
+  .content-container.reverse {
+    flex-direction: column;
+  }
+
+  .content-image img,
+  .content-image1 img {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .content-text {
+    min-width: 100%;
+  }
+
+  .content-text h2 {
+    font-size: 22px;
+    text-align: center;
+  }
+
+  .content-text p {
+    font-size: 14px;
+    text-align: left;
+  }
+
+  /* QUICK LINKS */
+  .quick-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 15px;
+  }
+
+  .quick-links .card {
+    padding: 15px;
+    text-align: center;
+    font-size: 15px;
+  }
+
+  /* FOOTER */
+  .footer-container {
+    flex-direction: column;
+    text-align: left;
+    gap: 10px;
+  }
+
+  .footer-col {
+    width: 100%;
+  }
+
+  .footer-col ul {
+    padding: 0;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .footer-socials {
+    justify-content: center;
+  }
+
+ 
+
+}
+</style>
+</body>
+</html>

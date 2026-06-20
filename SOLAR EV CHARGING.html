@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vidyuth Vaahan India</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="menu-overlay" id="menu-overlay"></div>
+
+    <!-- LOGO -->
+<div class="logo">
+      <a href="home.html">
+        <img src="logo.png" width="150px" height="100px" alt="Vidyuth Vaahan India Logo">
+      </a>
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+          <a href="#">EV Services</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown-menu">
+            <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+          </ul>
+        </li>
+        <li class="dropdown1">
+          <a href="#"class="active">OUR SOLAR SERVICES</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown1-menu">
+            <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+          </ul>
+        </li>
+
+
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact-us.html" class="contact-btn">Contact</a></li>  
+      </ul>
+    <div class="menu-overlay" id="menu-overlay"></div>
+      <div class="menu-toggle" id="menu-toggle">
+  <i class="fa fa-bars"></i>
+  </div>
+    </nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>SOLAR PV POWERED CHARGING  </h1>
+        <p>Smart • Sustainable • Cost Effective</p>
+    </div>
+</section>
+
+<style>
+
+/* HERO */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url(hero.jpeg) center/cover no-repeat;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+</style>
+
+<!-- PRODUCTS -->
+<section id="products" class="products">
+    <div class="container">
+        <h2 class="section-title">Our Solar EV Charging Solutions</h2>
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="1.png" alt="">
+                <h3>Level 1 Charger</h3>
+                <p>250W – 1.5kW Solar Powered Charging for 2 Wheelers.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="2.png" alt="">
+                <h3>Level 2 Charger</h3>
+                <p>1.5kW – 5kW Fast Solar Charging for Home & Office.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="3.png" alt="">
+                <h3>Level 3 Charger</h3>
+                <p>3kW – 20kW Commercial Solar EV Charging Station.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<style>
+    
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #12cc1e;
+}
+
+/* ===== PRODUCTS ===== */
+.products {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.product-card {
+    background: #f9fff9;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.product-card h3 {
+    color: #19c522;
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    font-size: 0.95rem;
+    color: #555;
+}
+</style>
+
+<!-- FEATURES -->
+<section id="features" class="features">
+    <div class="container feature-flex">
+        <div class="feature-image">
+            <img src="4.png" alt="1">
+        </div>
+        <div class="feature-content">
+            <h2>Why Choose Solar EV Charging?</h2>
+            <ul>
+                <li>100% Renewable Energy</li>
+                <li>Reduce Electricity Bills</li>
+                <li>Low Maintenance</li>
+                <li>Eco-Friendly & Sustainable</li>
+                <li>Perfect for Homes & Commercial Use</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* ===== FEATURES ===== */
+.features {
+    padding: 80px 0;
+    background: linear-gradient(to right, #e8f5e9, #ffffff);
+}
+
+.feature-flex {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.feature-image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.feature-content {
+    flex: 1;
+}
+
+.feature-content h2 {
+    margin-bottom: 20px;
+    color: #19cf26;
+    text-align: start;
+}
+
+.feature-content ul {
+    list-style: none;
+}
+
+.feature-content ul li {
+    margin-bottom: 12px;
+    font-size: 1rem;
+    padding-left: 20px;
+    position: relative;
+    text-align: start;
+}
+
+.feature-content ul li::before {
+    content: "✔";
+    color: #14c91d;
+    position: absolute;
+    left: 0;
+}
+</style>
+
+
+<!-- ABOUT -->
+<section class="about-solar">
+    <div class="container about-flex">
+        <div class="about-text">
+            <h2>About Solar EV Charging</h2>
+            <p>Solar EV Charging integrates photovoltaic panels with intelligent charging systems to deliver renewable power directly to electric vehicles.</p>
+            <p>Designed for residential, commercial, and public infrastructure with high efficiency and reliability.</p>
+        </div>
+        <div class="about-image">
+            <img src="5.png" alt="">
+        </div>
+    </div>
+</section>
+<style>
+    /* ===== ABOUT ===== */
+.about-solar {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.about-flex {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    margin-bottom: 20px;
+    color: #19be24;
+    text-align: start;
+}
+
+.about-text p {
+  font-size: 20px;
+    margin-bottom: 15px;
+    color: #555;
+    text-align: start;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+</style>
+
+<!-- HOW IT WORKS -->
+<section class="how-it-works">
+    <div class="container">
+        <h2 class="section-title">How It Works</h2>
+        <div class="work-steps">
+            <div class="step">
+                <h3>Solar Generation</h3>
+                <p>Panels convert sunlight into electricity.</p>
+            </div>
+            <div class="step">
+                <h3>Power Conversion</h3>
+                <p>Inverter converts DC into AC power.</p>
+            </div>
+            <div class="step">
+                <h3>EV Charging</h3>
+                <p>Smart charger safely powers your vehicle.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* ===== HOW IT WORKS ===== */
+.how-it-works {
+    padding: 80px 0;
+    background: #e8f5e9;
+}
+
+.work-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.step {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.step:hover {
+    transform: translateY(-6px);
+}
+
+.step h3 {
+    margin-bottom: 15px;
+    color: #18ca21;
+}
+
+
+</style>
+
+
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 - Logo & Contact -->
+    <div class="footer-col company">
+      <img src="logo.png" alt="Vidyuth Vaahan Logo" class="footer-logo">
+
+       <p>
+  #55, 3rd Main, Vyalikaval<br>
+  Bengaluru - 560 003<br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919940626416" >+91 99406 26416</a><br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919385266464" >+91 93852 66464</a><br>
+  <i class="fa-solid fa-envelope" ></i>
+  <a href="mailto:sales@vidyuthvaahanindia.com">
+    sales@vidyuthvaahanindia.com
+  </a>
+</p>
+    </div>
+
+    <!-- Column 2 - Quick Access -->
+    <div class="footer-col">
+      <h3>QUICK ACCESS</h3>
+      <ul>
+        <li><a href="home.html">HOME</a></li>
+        <li><a href="about-us.html">ABOUT US</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact-us.html">CONTACT US</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 - EV Services -->
+    <div class="footer-col">
+      <h3>EV Services</h3>
+      <ul>
+        <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 - Solar Services -->
+    <div class="footer-col">
+      <h3>Solar Services</h3>
+      <ul>
+       <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+      </ul>
+    </div>
+
+  </div>
+ 
+  <footer class="site-footer">
+  <div class="footer-socials">
+    <a href="https://www.facebook.com/ELECTRICVEHICLECONVERSION" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+    <!-- <a href="" class="social-icon"><i class="fab fa-x-twitter"></i></a> -->
+    <a href="https://www.youtube.com/@vidyuthvaahanindia" class="social-icon"><i class="fab fa-youtube"></i></a>
+    <!-- <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a> -->
+    <a href="" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <div class="footer-links">
+    <a href="faqs.html">FAQ's</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="T&C.html">Terms & Conditions</a>
+    <a href="disclaimer.html">Disclaimer</a>
+  </div>
+  <!-- Bottom Line -->
+  <div class="footer-bottom">
+    <span class="copyright">Copyright © 2026</span>
+    <span class="divider"><a href="home.html" > Vidyuth Vaahan India</a></span>
+    <span class="disclaimer">Designed and Developed by <a href="https://www.digiworq.com/"> Digiworq</a></span>
+  </div>
+</footer>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</footer>
+ <!-- Scroll To Top Button -->
+<button id="scrollTopBtn">
+  &#9650;
+</button>
+<script src="script.js"></script>
+
+<style>
+    /* ============================= */
+/* 📱 MOBILE RESPONSIVE (600px) */
+/* ============================= */
+
+@media (max-width: 600px) {
+
+    /* ===== HERO ===== */
+    .hero {
+        height: 350px;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    /* ===== PRODUCTS ===== */
+    .products {
+        padding: 50px 0;
+    }
+
+    .section-title {
+        font-size: 1.5rem;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .product-card img {
+        height: 180px;
+    }
+
+    /* ===== FEATURES ===== */
+    .feature-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .feature-image img {
+        max-width: 100%;
+    }
+
+    .feature-content h2 {
+        font-size: 20px;
+    }
+
+    .feature-content ul li {
+        font-size: 14px;
+    }
+
+    /* ===== ABOUT ===== */
+    .about-flex {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-text p {
+        font-size: 16px;
+    }
+
+    /* ===== HOW IT WORKS ===== */
+    .work-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .step {
+        padding: 20px;
+    }
+
+}
+</style>
+
+</body>
+</html>

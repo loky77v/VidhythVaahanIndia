@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vidyuth Vaahan India</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+    <!-- LOGO -->
+<div class="logo">
+      <a href="home.html">
+        <img src="logo.png" width="150px" height="100px" alt="Vidyuth Vaahan India Logo">
+      </a>
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html" >Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+          <a href="#" class="active">EV Services</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown-menu">
+            <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+          </ul>
+        </li>
+        <li class="dropdown1">
+          <a href="#">OUR SOLAR SERVICES</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown1-menu">
+            <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+          </ul>
+        </li>
+
+
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact-us.html" class="contact-btn">Contact</a></li>
+      </ul>
+     <div class="menu-overlay" id="menu-overlay"></div>
+      <div class="menu-toggle" id="menu-toggle">
+  <i class="fa fa-bars"></i>
+  </div>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Benefits of EV Conversion</h1>
+        <p>Switch to electric. Save money. Save the planet.</p>
+    </div>
+</section>
+
+<style>
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url(benefits.banner.jpg) center/cover no-repeat;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+</style>
+<div class="container">
+
+    <div class="section1">
+        <h2>Economics of Conversion</h2>
+        <p>
+            Converting a conventional IC engine vehicle into an electric vehicle 
+            is a smart and cost-effective solution. EV running cost is much lower 
+            compared to petrol vehicles, resulting in significant yearly savings.
+        </p>
+    </div>
+
+    <div class="section1">
+        <h2>Key Benefits</h2>
+        <div class="benefits-grid">
+            <div class="card">
+                <img src="lr.jpeg" alt="1">
+                <h3>Low Running Cost</h3>
+                <p>Electric vehicles cost significantly less per km compared to petrol vehicles.</p>
+            </div>
+
+            <div class="card">
+                <img src="ef.jpeg" alt="2">
+                <h3>Eco Friendly</h3>
+                <p>No emissions and less noise pollution for a cleaner environment.</p>
+            </div>
+
+            <div class="card">
+                <img src="lm.jpeg" alt="3">
+                <h3>Low Maintenance</h3>
+                <p>Fewer moving parts means reduced maintenance costs.</p>
+            </div>
+
+            <div class="card">
+                <img src="op.jpeg" alt="4">
+                <h3>Easy Operation</h3>
+                <p>No kick start, smooth drive, and reliable performance.</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+<style>
+  /* Container */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px 20px;
+}
+
+.section1 {
+    margin-bottom: 40px;
+}
+
+.section1 h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 35px;
+    color: #2fc93c;
+     padding-top: 30px;
+}
+.section1 p{
+    font-size: 15px;
+}
+ .section1 h2{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 35px;
+    color: #28d44d;
+    
+}
+.container img {
+    width: 100%;
+    border-radius: 12px;
+    gap: 30px;
+    display: block;
+    box-shadow: #000 ;
+}
+
+
+/* benefits */
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap:30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+   
+}
+.card h3{
+  text-align: center;
+  padding-top: 10px;
+  color: #22c55e;
+
+}
+.card p{
+  text-align: center;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* 4R Grid */
+.fourr-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.fourr-card {
+    background: #e4e4e9ea;
+    color: rgb(8, 8, 8);
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.fourr-card:hover {
+   
+    transform: scale(1.05);
+}
+@media (max-width:600px){
+  
+  /* QUICK LINKS */
+  .quick-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 15px;
+  }
+
+  .quick-links .card {
+    padding: 15px;
+    text-align: center;
+    font-size: 15px;
+  }
+}
+</style>
+
+<!--quick link-->
+ <section class="quick-links">
+            <a href="vvi-store.html" class="card">VVI Store</a>
+            <a href="benefits.html" class="card">Benefits of EV</a>
+            <a href="retrofitting-options.html" class="card">Retrofitting Options</a>
+        </section>
+        
+  
+ <!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 - Logo & Contact -->
+    <div class="footer-col company">
+      <img src="logo.png" alt="Vidyuth Vaahan Logo" class="footer-logo">
+
+       <p>
+  #55, 3rd Main, Vyalikaval<br>
+  Bengaluru - 560 003<br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919940626416" >+91 99406 26416</a><br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919385266464" >+91 93852 66464</a><br>
+  <i class="fa-solid fa-envelope" ></i>
+  <a href="mailto:sales@vidyuthvaahanindia.com">
+    sales@vidyuthvaahanindia.com
+  </a>
+</p>
+    </div>
+
+    <!-- Column 2 - Quick Access -->
+    <div class="footer-col">
+      <h3>QUICK ACCESS</h3>
+      <ul>
+        <li><a href="home.html">HOME</a></li>
+        <li><a href="about-us.html">ABOUT US</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact-us.html">CONTACT US</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 - EV Services -->
+    <div class="footer-col">
+      <h3>EV Services</h3>
+      <ul>
+        <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 - Solar Services -->
+    <div class="footer-col">
+      <h3>Solar Services</h3>
+      <ul>
+       <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+      </ul>
+    </div>
+
+  </div>
+ 
+  <footer class="site-footer">
+  <div class="footer-socials">
+    <a href="https://www.facebook.com/ELECTRICVEHICLECONVERSION" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+    <!-- <a href="" class="social-icon"><i class="fab fa-x-twitter"></i></a> -->
+    <a href="https://www.youtube.com/@vidyuthvaahanindia" class="social-icon"><i class="fab fa-youtube"></i></a>
+    <!-- <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a> -->
+    <a href="" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <div class="footer-links">
+    <a href="faqs.html">FAQ's</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="T&C.html">Terms & Conditions</a>
+    <a href="disclaimer.html">Disclaimer</a>
+  </div>
+  <!-- Bottom Line -->
+  <div class="footer-bottom">
+    <span class="copyright">Copyright © 2026</span>
+    <span class="divider"><a href="home.html" > Vidyuth Vaahan India</a></span>
+    <span class="disclaimer">Designed and Developed by <a href="https://www.digiworq.com/"> Digiworq</a></span>
+  </div>
+</footer>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</footer>
+
+<!-- Scroll To Top Button -->
+<button id="scrollTopBtn">
+  &#9650;
+</button>
+<script src="script.js"></script>
+
+</body>
+</html>

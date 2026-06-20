@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vidyuth Vaahan India</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<style>
+.hero1 {
+  height: 80vh;
+  background: linear-gradient(rgba(6, 78, 59, 0.573), rgba(6, 78, 59, 0.477)),
+    url("vvi-option.jpeg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 15px;
+}
+
+.hero1-content {
+  max-width: 700px;
+  color: white;
+  animation: fadeIn 1.2s ease;
+}
+
+.hero1-content h1 {
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.hero1-content h1 span {
+  color: #22c55e;
+}
+
+.hero1-content p {
+  margin-top: 15px;
+  font-size: 18px;
+  
+}
+
+/* MID GALLERY SECTION */
+.mid-gallery {
+  padding: 60px 20px;
+  background: #f9fafb;
+  text-align: center;
+}
+
+.mid-gallery h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #22c55e ;
+  font-weight: 600;
+}
+
+.gallery-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.gallery-item {
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.4s ease;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.08);
+}
+
+.gallery-item:hover {
+  transform: translateY(-8px);
+}
+/* PRODUCT SECTION - CLASSIC STYLE */
+.product {
+  padding: 80px 20px;
+  background: #ffffff;
+}
+
+.product-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.product-image img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease;
+}
+
+.product-image img:hover {
+  transform: scale(1.05);
+}
+
+.product-info {
+  padding: 10px;
+}
+
+.product-tag {
+  display: inline-block;
+  background: #ecfdf5;
+  color: #065f46;
+  padding: 6px 15px;
+  border-radius: 30px;
+  font-size: 14px;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.product-info h2 {
+  text-align: start;
+  font-size: 36px;
+  font-weight: 700;
+  color: #22c55e ;
+}
+
+.divider1 {
+  width: 70px;
+  height: 4px;
+  background: #065f46;
+  margin: 15px 0 25px;
+  border-radius: 5px;
+}
+
+.product-description {
+  text-align: start;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.product-features {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+
+.product-features li {
+  text-align: start;
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: #333;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+
+
+  /* HERO SECTION */
+  .hero1 {
+    height: 40vh;
+    padding: 20px;
+  }
+
+  .hero1-content h1 {
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .hero1-content p {
+    font-size: 14px;
+  }
+
+  .product-container {
+    grid-template-columns: 1fr;
+    text-align: start;
+  }
+
+  .divider {
+    margin: 15px auto 25px;
+  }
+  .product-info h2{
+    font-size: 1.5rem;
+  }
+}
+
+</style>
+
+<body>
+<!-- NAVBAR -->
+  <header class="navbar">
+
+    <!-- LOGO -->
+<div class="logo">
+      <a href="home.html">
+        <img src="logo.png" width="150px" height="100px" alt="Vidyuth Vaahan India Logo">
+      </a>
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+          <a href="#" class="active">EV Services</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown-menu">
+            <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+          </ul>
+        </li>
+        <li class="dropdown1">
+          <a href="#">OUR SOLAR SERVICES</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown1-menu">
+            <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+          </ul>
+        </li>
+        <li><a href="gallery.html">Gallery</a></li>
+       <li><a href="contact-us.html" class="contact-btn">Contact</a></li>
+      </ul>
+      <div class="menu-overlay" id="menu-overlay"></div>
+      <div class="menu-toggle" id="menu-toggle">
+  <i class="fa fa-bars"></i>
+  </div>
+    </nav>
+  </header>
+
+
+  <!-- HERO SECTION -->
+  <section class="hero1">
+    <div class="hero1-content">
+      <h1>Solar EV Charger for</h1>
+      <h1>2-Wheelers</h1>
+      <p>Clean • Efficient • Smart charging solution for electric scooters & bikes</p>
+      
+    </div>
+  </section>
+    <!-- GALLERY SECTION -->
+<section class="mid-gallery">
+  <div class="gallery-container">
+
+    <h2>Installation & Product Highlights</h2>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="evw.jpg" alt="Solar EV Charger Installation">
+      </div>
+
+      <div class="gallery-item">
+        <img src="evw1.jpg" alt="Solar Panel Setup">
+      </div>
+
+      <div class="gallery-item">
+        <img src="evw2.jpg" alt="2 Wheeler Charging">
+      </div>
+
+      <div class="gallery-item">
+        <img src="evw3.jpg" alt="EV Charger System">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+   <!-- Product Section -->
+<section class="product" id="product">
+  <div class="product-container">
+
+    <!-- Product Image -->
+    <div class="product-image">
+      <img src="evw3.jpg" alt="SolarPure EV Charger – 2W">
+    </div>
+
+    <!-- Product Details -->
+    <div class="product-info">
+      <span class="product-tag">Premium Solar Solution</span>
+      <h2>SolarPure EV Charger – 2W</h2>
+      <div class="divider1"></div>
+
+      <p class="product-description">
+        A high-efficiency Solar PV powered EV charger engineered for 
+        lithium and lead-acid battery systems used in electric scooters 
+        and motorcycles. Designed for durability, safety, and smart energy management.
+      </p>
+
+      <ul class="product-features">
+        <li><strong>Battery Support:</strong> 48V / 60V systems</li>
+        <li><strong>Solar Capacity:</strong> 250W – 1500W array compatible</li>
+        <li><strong>Controller:</strong> Advanced MPPT technology</li>
+        <li><strong>Charging Time:</strong> 3–6 hours</li>
+        <li><strong>Design:</strong> Eco-friendly & cost-efficient</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+ <!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 - Logo & Contact -->
+    <div class="footer-col company">
+      <img src="logo.png" alt="Vidyuth Vaahan Logo" class="footer-logo">
+
+       <p>
+  #55, 3rd Main, Vyalikaval<br>
+  Bengaluru - 560 003<br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919940626416" >+91 99406 26416</a><br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919385266464" >+91 93852 66464</a><br>
+  <i class="fa-solid fa-envelope" ></i>
+  <a href="mailto:sales@vidyuthvaahanindia.com">
+    sales@vidyuthvaahanindia.com
+  </a>
+</p>
+    </div>
+
+    <!-- Column 2 - Quick Access -->
+    <div class="footer-col">
+      <h3>QUICK ACCESS</h3>
+      <ul>
+        <li><a href="home.html">HOME</a></li>
+        <li><a href="about-us.html">ABOUT US</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact-us.html">CONTACT US</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 - EV Services -->
+    <div class="footer-col">
+      <h3>EV Services</h3>
+      <ul>
+        <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 - Solar Services -->
+    <div class="footer-col">
+      <h3>Solar Services</h3>
+      <ul>
+       <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+      </ul>
+    </div>
+
+  </div>
+ 
+  <footer class="site-footer">
+  <div class="footer-socials">
+    <a href="https://www.facebook.com/ELECTRICVEHICLECONVERSION" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+    <!-- <a href="" class="social-icon"><i class="fab fa-x-twitter"></i></a> -->
+    <a href="https://www.youtube.com/@vidyuthvaahanindia" class="social-icon"><i class="fab fa-youtube"></i></a>
+    <!-- <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a> -->
+    <a href="" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <div class="footer-links">
+    <a href="faqs.html">FAQ's</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="T&C.html">Terms & Conditions</a>
+    <a href="disclaimer.html">Disclaimer</a>
+  </div>
+  <!-- Bottom Line -->
+  <div class="footer-bottom">
+    <span class="copyright">Copyright © 2026</span>
+    <span class="divider"><a href="home.html" > Vidyuth Vaahan India</a></span>
+    <span class="disclaimer">Designed and Developed by <a href="https://www.digiworq.com/"> Digiworq</a></span>
+  </div>
+</footer>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</footer>
+<!-- Scroll To Top Button -->
+<button id="scrollTopBtn">
+  &#9650;
+</button>
+<script src="script.js"></script>
+</body>
+</html>

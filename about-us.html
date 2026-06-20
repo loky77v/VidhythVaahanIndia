@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vidyuth Vaahan India</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<style>
+  /* SECTIONS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.6;
+}
+
+/* SECTION COMMON */
+.section1 {
+    padding: 60px 10%;
+}
+
+.section1 h3 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 36px;
+    color: #13d142;
+}
+
+.section1 p {
+    text-decoration: none;
+    font-size: 18px;
+    color: #333;
+}
+
+/* TWO COLUMN LAYOUT */
+.grid-6{
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+.grid-2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.grid-2 div,
+.grid-6 div {
+    flex: 1;
+}
+
+.grid-2 h3,
+.grid-6 h3 {
+    text-align: left;
+   
+}
+
+/* IMAGES */
+.grid-6 img{
+    width: 60%;
+    max-width: 350px;
+     border-radius: 15px;
+}
+.grid-2 img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 15px;
+}
+
+.section1 img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+/* CARDS */
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+/* EV SECTION */
+.ev-section img {
+    display: block;
+    margin: 0 auto 30px;
+    max-width: 800px;
+    width: 100%;
+}
+
+/* EV Comparison */
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding-left: 80px;
+}
+
+.grid-4 h4 {
+    color: #13d142;
+    margin-bottom: 15px;
+}
+
+/* TESTIMONIALS */
+.testimonials {
+    text-align: center;
+}
+
+ .testimonial-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.testimonial {
+    background: #fff;
+    padding: 30px;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.testimonial img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+</style>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+    <!-- LOGO -->
+<div class="logo">
+      <a href="home.html">
+        <img src="logo.png" width="150px" height="100px" alt="Vidyuth Vaahan India Logo">
+      </a>
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html" >Home</a></li>
+        <li><a href="about-us.html" class="active">About Us</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+          <a href="#">EV Services</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown-menu">
+            <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+          </ul>
+        </li>
+        <li class="dropdown1">
+          <a href="#">OUR SOLAR SERVICES</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown1-menu">
+            <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+          </ul>
+        </li>
+
+
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact-us.html" class="contact-btn">Contact</a></li>
+      </ul>
+      <div class="menu-overlay" id="menu-overlay"></div>
+      <div class="menu-toggle" id="menu-toggle">
+  <i class="fa fa-bars"></i>
+  </div>
+    </nav>
+</header>
+
+<!-- hero -->
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>About Us</h1>
+        <p>Breathe New Life Into Your Old 2-Wheelers</p>
+    </div>
+</section>
+
+<style>
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url(about-banner2.jpg) center/cover no-repeat;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+@media (max-width: 600px) {
+
+    /* Reduce section padding */
+    .section1 {
+        padding: 40px 5%;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        height: 300px;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    /* STACK ALL FLEX GRIDS */
+    .grid-2,
+    .grid-6 {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .grid-2 div,
+    .grid-6 div {
+        width: 100%;
+    }
+
+    /* Images full width on mobile */
+    .grid-6 img,
+    .grid-2 img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* EV comparison grid */
+    .grid-4 {
+        grid-template-columns: 1fr;
+        padding-left: 0;
+        text-align: center;
+        
+    }
+
+    /* Cards spacing */
+    .grid-3 {
+        gap: 20px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    /* Testimonials stacked */
+    .testimonial-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .testimonial {
+        max-width: 100%;
+    }
+    .ev-section ul{
+        padding-left: 30px;
+    }
+
+}
+</style>
+
+
+
+<!-- FOUNDER SECTION -->
+<div class="section1 grid-6">
+    <div>
+        <img src="ale.png" alt="Founder Satish Subbaram">
+    </div>
+    <div>
+        <h3>Founder & Vision</h3>
+        <p>
+            With deep expertise in Solar Energy Systems, EV integration,
+            battery management and IT-enabled automation, the founder
+            envisioned giving a second life to legacy scooters instead
+            of scrapping them.
+        </p>
+        <p>
+            His mission: Reduce pollution, reduce waste, and make EV
+            adoption affordable and practical.
+        </p>
+    </div>
+</div>
+
+<div class="section1 grid-2">
+    <div>
+        <h3>Who We Are</h3>
+       <div class="grid-6">
+        <p>
+            Vidyuth Vaahan India (VVI) is a forward-thinking EV retrofit company
+            focused on transforming conventional petrol scooters into efficient,
+            eco-friendly electric vehicles.
+            <br><br>
+        
+            Founded by Satish Subbaram, a technopreneur with 35+ years of experience
+            in Renewable Energy and EV industries, VVI combines innovation with
+            sustainability to accelerate India’s transition to electric mobility.
+        </p>
+        </div>
+    </div>
+    <div>
+        <img src="s1.png" alt="VVI Workshop">
+    </div>
+</div>
+
+<!-- TECHNICAL EXPERTISE -->
+<div class="section1">
+    <h3>Technical Expertise</h3>
+    <div class="grid-3">
+        <div class="card">
+            <img src="motar.png" alt="EV Motor Integration">
+            <h4>Motor Integration</h4>
+            <p>Efficient electric motors integrated with existing drivetrains.</p>
+        </div>
+
+        <div class="card">
+            <img src="battery.png" alt="Battery System">
+            <h4>Battery Systems</h4>
+            <p>Advanced Lithium battery management with safety controls.</p>
+        </div>
+
+        <div class="card">
+            <img src="complete.png" alt="EV Retrofit Process">
+            <h4>Complete Retrofit</h4>
+            <p>Re-engineering ICE vehicles into smooth electric mobility solutions.</p>
+        </div>
+    </div>
+</div>
+
+<!-- EV VS ICE -->
+<div class="section1 ev-section">
+    <h3>EV vs IC Engine</h3>
+    <img src="ev.pet.png" alt="EV Comparison">
+    <div class="grid-4">
+        <div>
+            <h4>Electric Vehicle</h4>
+            <ul>
+                <li>Zero pollution</li>
+                <li>Low maintenance</li>
+                <li>Fewer moving parts</li>
+                <li>Lower running cost</li>
+            </ul>
+        </div>
+        <div >
+            <h4>Petrol Vehicle</h4>
+            <ul>
+                <li>High fuel dependency</li>
+                <li>Regular servicing</li>
+                <li>Noise & air pollution</li>
+                <li>High operational cost</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- TESTIMONIALS -->
+<div class="section1 testimonials">
+    <h3>Customer Testimonials</h3>
+<div class="testimonial-container ">
+    <div class="testimonial">
+        <img src="deepak.jpg" alt="Customer 1">
+        <p>
+            “Our 1990 Kinetic Honda was beautifully converted into a smooth
+            Green EV scooter. No fuel visits and no pollution!”
+        </p>
+        <h4>- Deepak S, Bangalore</h4>
+    </div>
+
+    <div class="testimonial">
+        <img src="akash.jpg" alt="Customer 2">
+        <p>
+            “We didn’t scrap our old Priya scooter. VVI gave it a second
+            life as an electric vehicle.”
+        </p>
+        <h4>- Ashok M, Mysore</h4>
+    </div>
+    </div>
+</div>
+
+
+
+ <!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 - Logo & Contact -->
+    <div class="footer-col company">
+      <img src="logo.png" alt="Vidyuth Vaahan Logo" class="footer-logo">
+
+       <p>
+  #55, 3rd Main, Vyalikaval<br>
+  Bengaluru - 560 003<br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919940626416" >+91 99406 26416</a><br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919385266464" >+91 93852 66464</a><br>
+  <i class="fa-solid fa-envelope" ></i>
+  <a href="mailto:sales@vidyuthvaahanindia.com">
+    sales@vidyuthvaahanindia.com
+  </a>
+</p>
+    </div>
+
+    <!-- Column 2 - Quick Access -->
+    <div class="footer-col">
+      <h3>QUICK ACCESS</h3>
+      <ul>
+        <li><a href="home.html">HOME</a></li>
+        <li><a href="about-us.html">ABOUT US</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact-us.html">CONTACT US</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 - EV Services -->
+    <div class="footer-col">
+      <h3>EV Services</h3>
+      <ul>
+        <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 - Solar Services -->
+    <div class="footer-col">
+      <h3>Solar Services</h3>
+      <ul>
+       <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+      </ul>
+    </div>
+
+  </div>
+ 
+  <footer class="site-footer">
+  <div class="footer-socials">
+    <a href="https://www.facebook.com/ELECTRICVEHICLECONVERSION" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+    <!-- <a href="" class="social-icon"><i class="fab fa-x-twitter"></i></a> -->
+    <a href="https://www.youtube.com/@vidyuthvaahanindia" class="social-icon"><i class="fab fa-youtube"></i></a>
+    <!-- <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a> -->
+    <a href="" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <div class="footer-links">
+    <a href="faqs.html">FAQ's</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="T&C.html">Terms & Conditions</a>
+    <a href="disclaimer.html">Disclaimer</a>
+  </div>
+  <!-- Bottom Line -->
+  <div class="footer-bottom">
+    <span class="copyright">Copyright © 2026</span>
+    <span class="divider"><a href="home.html" > Vidyuth Vaahan India</a></span>
+    <span class="disclaimer">Designed and Developed by <a href="https://www.digiworq.com/"> Digiworq</a></span>
+  </div>
+</footer>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</footer>
+
+<!-- Scroll To Top Button -->
+<button id="scrollTopBtn">
+  &#9650;
+</button>
+<script src="script.js"></script>
+<style>
+    @media (max-width: 600px) {
+
+    /* Reduce section padding */
+    .section1 {
+        padding: 40px 5%;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        height: 300px;
+        padding: 20px;
+    }
+
+    .hero h1 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 14px;
+    }
+
+    /* STACK ALL FLEX GRIDS */
+    .grid-2,
+    .grid-6 {
+
+        flex-direction: column;
+        text-align: left;
+        gap: 25px;
+    }
+
+    .grid-2 div,
+    .grid-6 div {
+        width: 100%;
+    }
+
+    /* Images full width on mobile */
+    .grid-6 img,
+    .grid-2 img {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* EV comparison grid */
+    .grid-4 {
+        padding-left: 70px;
+        grid-template-columns: 1fr;
+        padding-left: 0;
+        text-align: left;
+        
+    }
+
+    /* Cards spacing */
+    .grid-3 {
+        gap: 20px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    /* Testimonials stacked */
+    .testimonial-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .testimonial {
+        max-width: 100%;
+    }
+
+}
+</style>
+
+</body>
+</html>

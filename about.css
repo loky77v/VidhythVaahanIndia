@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #222;
+    background: #fafafa;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+
+   /* Header */
+.header {
+    color: #eef7f3;
+  height: 70vh;
+  background: linear-gradient(rgba(4, 43, 11, 0.418), rgba(6, 78, 59, 0.425)),
+    url("https://www.vidyuthvaahanindia.com/assets/img/about-banner2.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.header-content {
+  max-width: 700px;
+  color: white;
+  animation: fadeIn 1.2s ease;
+}
+
+.header-content h1 {
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.header-content h3 {
+  margin-top: 15px;
+  font-size: 18px;
+  opacity: 0.9;
+  color: #22c55e;
+
+}
+
+
+
+.container {
+   max-width: 1200px;
+   padding: 20px 100px;
+   margin: 0 auto;
+}
+
+
+
+.profile {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+   
+}
+
+.content {
+    max-width: 50%;
+}
+
+
+
+.about-section img,
+.comparison img,
+.ev-facts img {
+  
+    margin: 1rem 0;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #004d40;
+    margin-top: 2rem;
+}
+
+ul {
+    margin: 1rem 0;
+    list-style-type: disc;
+    padding-left: 1.2rem;
+}
+
+.testimonials {
+    background: #eef7f3;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-top: 2rem;
+}
+
+.testimonial {
+    margin-bottom: 1.5rem;
+}
+
+.testimonial img {
+    max-width: 120px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 1rem;
+}
+
+blockquote {
+    font-style: italic;
+}
+
+

@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us • Vidyuth Vaahan India</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,600&display=swap" rel="stylesheet">
+
+  <style>
+    /* Prevent elements from exceeding screen width */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+    body {
+      margin: 0;
+      font-family: "Montserrat", sans-serif;
+      background: #ffffff;
+      color: #222;
+
+    }
+    
+
+    /* HERO */
+    .hero {
+  height: 70vh;
+  background: linear-gradient(rgba(6, 78, 59, 0.363), rgba(6, 78, 59, 0.797)),
+    url("contact.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero-content {
+  max-width: 700px;
+  color: white;
+  animation: fadeIn 1.2s ease;
+}
+
+.hero-content h1 {
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.hero-content h3 {
+  margin-top: 15px;
+  font-size: 18px;
+  opacity: 0.9;
+  color: white;
+}
+.hero {
+  position: relative;
+  z-index: 0;
+}
+.navbar {
+  position: relative;
+  z-index: 99999;
+}
+
+.dropdown-menu {
+  position: absolute;
+  z-index: 999999;
+}
+
+.hero,
+.hero-content,
+.hero-text {
+  position: relative;
+  z-index: 1;
+}
+
+
+    /* MAIN CONTAINER */
+    .container {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    .contact-wrapper {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+      background: #f9f9f9;
+      padding: 35px;
+      border-radius: 12px;
+      border: 1px solid #e5e5e5;
+    }
+
+    /* FORM */
+    .contact-form {
+      flex: 1;
+      min-width: 320px;
+    }
+    .contact-form h2 {
+      margin-top: 0;
+      font-size: 24px;
+      color: #22c55e;
+      margin-bottom: 8px;
+      text-align: start;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: #22c55e;
+    }
+
+    .contact-form button {
+      width: 100%;
+      background: #22c55e;
+      color: white;
+      font-size: 15px;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    .contact-form button:hover {
+      background: #22c55e;
+    }
+
+    /* RIGHT CONTACT INFO */
+    .contact-right {
+      flex: 1;
+      min-width: 320px;
+    }
+
+    .info-card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      border: 1px solid #e5e5e5;
+    }
+
+    .info-card h3 {
+      margin: 0;
+      font-size: 20px;
+      color: #22c55e;
+      margin-bottom: 12px;
+    }
+
+    .info-card p {
+      margin: 10px 0;
+      font-size: 14px;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* QUICK CONTACT */
+    .quick-contact {
+      max-width: 1100px;
+      margin: auto;
+      padding: 40px 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .quick-card {
+      background: white;
+      border: 1px solid #e5e5e5;
+      padding: 22px;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .quick-card i {
+      font-size: 30px;
+      color: #22c55e;
+      margin-bottom: 10px;
+    }
+
+    .quick-card h3 {
+      margin: 8px 0;
+      font-size: 16px;
+      color: #22c55e;
+    }
+
+    .quick-card p {
+      margin: 4px 0;
+      font-size: 14px;
+      color: #444;
+    }
+    .quick-card a{
+      text-decoration: none;
+      color: #000;
+    }
+    .quick-card a:hover{
+      color: white;
+    }
+
+    .map-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e5e5e5;
+  margin-top: 20px;
+}
+
+.map-card h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  color: #22c55e;
+}
+
+.map-card .map-box {
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 250px;
+}
+
+.map-card .map-box iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+
+    /* FAQ SECTION */
+.faq-section {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.faq-section h2 {
+  font-size: 28px;
+  color: #22c55e;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.faq-sub {
+  text-align: center;
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 35px;
+}
+
+.faq-box {
+  max-width: 850px;
+  margin: auto;
+}
+
+.faq-item {
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+.faq-question {
+  width: 100%;
+  padding: 16px 18px;
+  background: #ffffff;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #064e3b;
+  transition: 0.3s ease;
+}
+
+.faq-question:hover {
+  background: #f0fdf4;
+  color: #000; /* keep text black */
+}
+
+.faq-question:hover span {
+  color: #000; /* keep question text black */
+}
+
+.faq-question:hover i {
+  color: #064e3b; /* keep icons green/dark */
+}
+
+
+.faq-icon {
+  font-size: 16px;
+  transition: transform 0.3s ease;
+  color: #22c55e;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  background: #fafafa;
+  transition: max-height 0.35s ease;
+  padding: 0 18px;
+}
+
+.faq-answer p {
+  margin: 15px 0;
+  font-size: 14px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ACTIVE OPEN FAQ */
+.faq-item.active .faq-answer {
+  max-height: 200px;
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(180deg);
+}
+  </style>
+
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+    <div class="logo">
+      <a href="home.html">
+        <img src="logo.png" width="150px" height="100px" alt="Vidyuth Vaahan India Logo">
+      </a>
+    </div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+
+        <li class="dropdown">
+          <a href="#">EV Services</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown-menu">
+            <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+          </ul>
+        </li>
+
+        <li class="dropdown1">
+          <a href="#">Our Solar Services</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown1-menu">
+            <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+          </ul>
+        </li>
+
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact-us.html" class="active">Contact</a></li>
+      </ul>
+     <div class="menu-overlay" id="menu-overlay"></div>
+      <div class="menu-toggle" id="menu-toggle">
+  <i class="fa fa-bars"></i>
+  </div>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero1">
+    <div class="hero1-content">
+      <h1>Contact Us</h1>
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <div class="container">
+    <div class="contact-wrapper">
+
+      <!-- LEFT FORM -->
+      <div class="contact-form">
+        <h2>Send Us a Message</h2>
+        
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="firstName">First Name *</label>
+            <input type="text" id="firstName" name="firstName" required placeholder="Your first name">
+          </div>
+
+          <div class="form-group">
+            <label for="lastName">Last Name *</label>
+            <input type="text" id="lastName" name="lastName" required placeholder="Your last name">
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone *</label>
+            <input type="tel" id="phone" name="phone" required placeholder="e.g. +919876543210">
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required placeholder="e.g. example@mail.com">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Type your message here..."></textarea>
+          </div>
+
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+
+      <!-- RIGHT SIDE CONTACT INFO -->
+     <div class="contact-right">
+
+  <div class="info-card">
+    <h3>Contact Information</h3>
+    <p><strong>Address:</strong> #55, 3rd Main, Vyalikaval, Bengaluru - 560003, India</p>
+    <p><strong>Phone:</strong> +91 99406 26416 | +91 93852 66464</p>
+    <p><strong>Email:</strong> sales@vidyuthvaahanindia.com</p>
+    <p><strong>Working Hours:</strong> Mon - Sat (9:00 AM - 6:00 PM)</p>
+  </div>
+
+  <div class="map-card">
+    <h3>Find Us on Google Maps</h3>
+    <div class="map-box">
+      <iframe 
+        src="https://www.google.com/maps?q=Vidyuth%20Vaahan%20India%20Bangalore&output=embed"
+        allowfullscreen=""
+        loading="lazy">
+      </iframe>
+    </div>
+  </div>
+
+</div>
+
+
+    </div>
+  </div>
+
+  <!-- QUICK CONTACT CARDS -->
+  <section class="quick-contact">
+    <div class="quick-card">
+      <i class="fas fa-phone-alt"></i>
+      <h3>Call Us</h3>
+      <p><a href="tel:+919940626416" >+91 99406 26416</a></p>
+      <p><a href="tel:+919940626416" >+91 93852 66464</a></p>
+    </div>
+
+    <div class="quick-card">
+      <i class="fas fa-envelope"></i>
+      <h3>Email Us</h3>
+      <p><a href="mailto:sales@vidyuthvaahanindia.com">sales@vidyuthvaahanindia.com</a></p>
+      <p><a href="mailto:support@vidyuthvaahanindia.com">support@vidyuthvaahanindia.com</a></p>
+    </div>
+
+    <div class="quick-card">
+      <i class="fas fa-map-marker-alt"></i>
+      <a href="https://www.google.com/maps?ll=13.002556,77.576836&z=17&t=m&hl=en-US&gl=US&mapclient=embed&cid=3016592833356025884">
+      <h3>Visit Us</h3>
+      <p>#55, 3rd Main, Vyalikaval</p>
+      <p>Bengaluru - 560003</p>
+      </a>
+    </div>
+  </section>
+
+
+<section class="faq-section">
+  <h2>Frequently Asked Questions</h2>
+  <p class="faq-sub">Quick answers to common questions about EV retrofitting & solar charging.</p>
+
+  <div class="faq-box">
+
+    <div class="faq-item">
+      <button class="faq-question">
+        <span>1. How long does EV conversion take?</span>
+      </button>
+      <div class="faq-answer">
+        <p>EV retrofitting usually takes 1–3 days depending on the vehicle model and kit type.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        <span>2. What is the battery warranty?</span>
+        </i>
+      </button>
+      <div class="faq-answer">
+        <p>Battery warranty depends on the selected package. Usually it ranges from 1 to 3 years.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        <span></i>3. Is EV retrofitting legal in India?</span>
+      </button>
+      <div class="faq-answer">
+        <p>Yes, EV conversion is legal if it follows government-approved retrofitting standards.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        <span>4. Can I charge my EV using Solar?</span>
+        <i class="fa-solid fa-chevron-down faq-icon"></i>
+      </button>
+      <div class="faq-answer">
+        <p>Yes! We provide solar EV charging solutions for 2-wheelers, 3-wheelers and 4-wheelers.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+  <!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 - Logo & Contact -->
+    <div class="footer-col company">
+      <img src="logo.png" alt="Vidyuth Vaahan Logo" class="footer-logo">
+
+       <p>
+  #55, 3rd Main, Vyalikaval<br>
+  Bengaluru - 560 003<br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919940626416" >+91 99406 26416</a><br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919385266464" >+91 93852 66464</a><br>
+  <i class="fa-solid fa-envelope" ></i>
+  <a href="mailto:sales@vidyuthvaahanindia.com">
+    sales@vidyuthvaahanindia.com
+  </a>
+</p>
+    </div>
+
+    <!-- Column 2 - Quick Access -->
+    <div class="footer-col">
+      <h3>QUICK ACCESS</h3>
+      <ul>
+        <li><a href="home.html">HOME</a></li>
+        <li><a href="about-us.html">ABOUT US</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact-us.html">CONTACT US</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 - EV Services -->
+    <div class="footer-col">
+      <h3>EV Services</h3>
+      <ul>
+        <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 - Solar Services -->
+    <div class="footer-col">
+      <h3>Solar Services</h3>
+      <ul>
+       <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+      </ul>
+    </div>
+
+  </div>
+ 
+  <footer class="site-footer">
+  <div class="footer-socials">
+    <a href="https://www.facebook.com/ELECTRICVEHICLECONVERSION" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+    <!-- <a href="" class="social-icon"><i class="fab fa-x-twitter"></i></a> -->
+    <a href="https://www.youtube.com/@vidyuthvaahanindia" class="social-icon"><i class="fab fa-youtube"></i></a>
+    <!-- <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a> -->
+    <a href="" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <div class="footer-links">
+    <a href="faqs.html">FAQ's</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="T&C.html">Terms & Conditions</a>
+    <a href="disclaimer.html">Disclaimer</a>
+  </div>
+  <!-- Bottom Line -->
+  <div class="footer-bottom">
+    <span class="copyright">Copyright © 2026</span>
+    <span class="divider"><a href="home.html" > Vidyuth Vaahan India</a></span>
+    <span class="disclaimer">Designed and Developed by <a href="https://www.digiworq.com/"> Digiworq</a></span>
+  </div>
+</footer>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</footer>
+
+<script>
+  const faqItems = document.querySelectorAll(".faq-item");
+
+  faqItems.forEach(item => {
+    const question = item.querySelector(".faq-question");
+
+    question.addEventListener("click", () => {
+      faqItems.forEach(otherItem => {
+        if (otherItem !== item) {
+          otherItem.classList.remove("active");
+        }
+      });
+
+      item.classList.toggle("active");
+    });
+  });
+</script>
+<!-- Scroll To Top Button -->
+<button id="scrollTopBtn">
+  &#9650;
+</button>
+<script src="script.js"></script>
+<style>
+  /* ============================= */
+/* MOBILE RESPONSIVE (≤600px) */
+/* ============================= */
+@media (max-width: 600px) {
+
+  /* HERO SECTION */
+  .hero,
+  .hero1 {
+    height: 35vh;
+    padding: 20px;
+  }
+
+  .hero-content h1,
+  .hero1-content h1 {
+    font-size: 26px;
+  }
+
+  .hero-content h3 {
+    font-size: 14px;
+  }
+
+  /* NAVBAR */
+  .navbar {
+    padding: 10px 15px;
+  }
+
+  .logo img {
+    width: 120px;
+    height: auto;
+  }
+
+  /* MAIN CONTAINER */
+  .container {
+    margin: 30px auto;
+    padding: 0 15px;
+  }
+
+  .contact-wrapper {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .contact-form,
+  .contact-right {
+    width: 100%;
+    min-width: 100%;
+  }
+
+  /* FORM */
+  .contact-form h2 {
+    font-size: 20px;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .contact-form button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  /* INFO CARD */
+  .info-card h3 {
+    font-size: 18px;
+  }
+
+  .info-card p {
+    font-size: 13px;
+  }
+
+  /* MAP */
+  .map-card .map-box {
+    height: 200px;
+  }
+
+  /* QUICK CONTACT */
+  .quick-contact {
+    grid-template-columns: 1fr;
+    padding: 30px 15px;
+  }
+
+  .quick-card {
+    padding: 18px;
+  }
+
+  .quick-card h3 {
+    font-size: 15px;
+  }
+
+  .quick-card p {
+    font-size: 13px;
+  }
+
+  /* FAQ SECTION */
+  .faq-section {
+    padding: 40px 15px;
+  }
+
+  .faq-section h2 {
+    font-size: 22px;
+  }
+
+  .faq-question {
+    font-size: 14px;
+    padding: 14px;
+  }
+
+  .faq-answer p {
+    font-size: 13px;
+  }
+
+  /* FOOTER */
+  .footer-container {
+    flex-direction: column;
+    text-align: left;
+    gap: 25px;
+  }
+
+  .footer-col {
+    width: 100%;
+  }
+
+  .footer-col ul {
+    padding: 0;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 10px;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .footer-socials {
+    justify-content: center;
+  }
+
+  /* SCROLL BUTTON */
+  #scrollTopBtn {
+    right: 15px;
+    bottom: 15px;
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+  }
+
+}
+</style>
+
+</body>
+</html>

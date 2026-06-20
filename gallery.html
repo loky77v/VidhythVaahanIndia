@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vidyuth Vaahan India</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<style>
+ /* HERO */
+.hero1 {
+  height: 70vh;
+  background: linear-gradient(rgba(6, 78, 59, 0.363), rgba(6, 78, 59, 0.797)),
+    url("gallery-banner.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.hero1-content {
+  max-width: 700px;
+  color: white;
+}
+
+.hero1-content h1 {
+  font-size: 50px;
+  font-weight: 700;
+}
+
+.hero1-content h3 {
+  margin-top: 15px;
+  font-size: 18px;
+  opacity: 0.9;
+  color: #22c55e;
+
+}
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 15px;
+      padding: 30px 5%;
+    }
+    .gallery-grid img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      cursor: pointer;
+      transition: 0.3s ease;
+      border-radius: 2px;
+    }
+    .gallery-grid img:hover {
+      transform: scale(1.05);
+    }
+     
+    /* Lightbox overlay */
+    .lightbox {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.9);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+    .lightbox img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 12px;
+    }
+    .lightbox .close-btn {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      font-size: 40px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .gallery-filters {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: white;
+  color: #22c55e;
+  border: 2px solid #22c55e;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+.filter-btn:hover {
+  background: #22c55e;
+  color: white;
+  border-color: #22c55e;
+  transform: translateY(-3px) scale(1.05);
+}
+
+.filter-btn.active {
+    background: #22c55e;
+  color: white;
+  border-color: #22c55e;
+  box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.25);
+  transform: scale(1.05);
+}
+
+</style>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+
+    <!-- LOGO -->
+<div class="logo">
+      <a href="home.html">
+        <img src="logo.png" width="150px" height="100px" alt="Vidyuth Vaahan India Logo">
+      </a>
+    </div>
+
+    <!-- NAV LINKS -->
+    <nav>
+      <ul class="nav-links">
+        <li><a href="home.html" >Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+
+        <!-- DROPDOWN -->
+        <li class="dropdown">
+          <a href="#">EV Services</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown-menu">
+            <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+          </ul>
+        </li>
+        <li class="dropdown1">
+          <a href="#">OUR SOLAR SERVICES</a>
+          <i class="fa-solid fa-chevron-down dropdown-icon"></i>
+          <ul class="dropdown1-menu">
+            <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+          </ul>
+        </li>
+
+
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact-us.html" class="contact-btn">Contact</a></li>  
+      </ul>
+      <div class="menu-overlay" id="menu-overlay"></div>
+      <div class="menu-toggle" id="menu-toggle">
+  <i class="fa fa-bars"></i>
+  </div>
+    </nav>
+ </header>
+ 
+  <!-- Gallery Page Header -->
+  <section class="hero1">
+    <div class="hero1-content">
+      <h1>Gallery</h1>
+    </div>
+  </section>
+</head>
+<body>
+
+  <!-- FILTER BUTTONS -->
+  <div class="gallery-filters">
+  <button onclick="filterGallery('ev', this)" class="filter-btn">EV Gallery</button>
+  <button onclick="filterGallery('solar', this)" class="filter-btn">Solar Gallery</button>
+  <button onclick="filterGallery('all', this)" class="filter-btn active">All</button>
+</div>
+
+  <!-- GALLERY GRID -->
+  <div class="gallery-grid" id="galleryGrid">
+    
+    <!-- EV IMAGES -->
+    <img src="ev1.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev2.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev3.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev4.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev5.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev6.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev7.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev8.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev9.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev10.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev11.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev12.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev13.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev14.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev15.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev16.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev17.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev18.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev19.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev20.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev21.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev22.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev23.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev24.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev25.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev26.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev27.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev28.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev29.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev30.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev31.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev32.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev33.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev34.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev35.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev36.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev37.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev38.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev39.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev40.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev41.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev42.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev43.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev44.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev45.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev46.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev47.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev48.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev49.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+    <img src="ev50.jpg" data-cat="ev" onclick="openLightbox(this.src)" alt="EV Image">
+
+    <!-- SOLAR IMAGES -->
+    <img src="solar1.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar2.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar3.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar4.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar5.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar6.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar7.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar8.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar9.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar10.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar11.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar12.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar13.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar14.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar15.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar16.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar17.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar18.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar19.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar20.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar21.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar22.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar23.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar24.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar25.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar26.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar27.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar28.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar29.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar30.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar31.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar32.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+    <img src="solar33.jpg" data-cat="solar" onclick="openLightbox(this.src)" alt="Solar Image">
+
+  </div>
+
+  <!-- LIGHTBOX POPUP -->
+<div class="lightbox" id="lightbox">
+  <span class="close-btn" onclick="closeLightbox()">&times;</span>
+
+  <!-- PREV BUTTON -->
+  <span class="prev-btn" onclick="prevImage()">&#10094;</span>
+
+  <img id="lightboxImg" src="">
+
+  <!-- NEXT BUTTON -->
+  <span class="next-btn" onclick="nextImage()">&#10095;</span>
+</div>
+
+  </script>
+  
+<script>
+  document.addEventListener("keydown", function(event) {
+
+    // Only work if lightbox is open
+    if (document.getElementById("lightbox").style.display === "flex") {
+
+      if (event.key === "ArrowRight") {
+        nextImage();
+      }
+
+      if (event.key === "ArrowLeft") {
+        prevImage();
+      }
+
+      if (event.key === "Escape") {
+        closeLightbox();
+      }
+    }
+  });
+</script>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1 - Logo & Contact -->
+    <div class="footer-col company">
+      <img src="logo.png" alt="Vidyuth Vaahan Logo" class="footer-logo">
+
+       <p>
+  #55, 3rd Main, Vyalikaval<br>
+  Bengaluru - 560 003<br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919940626416" >+91 99406 26416</a><br>
+  <i class="fa-solid fa-phone"></i> 
+  <a href="tel:+919385266464" >+91 93852 66464</a><br>
+  <i class="fa-solid fa-envelope" ></i>
+  <a href="mailto:sales@vidyuthvaahanindia.com">
+    sales@vidyuthvaahanindia.com
+  </a>
+</p>
+    </div>
+
+    <!-- Column 2 - Quick Access -->
+    <div class="footer-col">
+      <h3>QUICK ACCESS</h3>
+      <ul>
+        <li><a href="home.html">HOME</a></li>
+        <li><a href="about-us.html">ABOUT US</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact-us.html">CONTACT US</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3 - EV Services -->
+    <div class="footer-col">
+      <h3>EV Services</h3>
+      <ul>
+        <li><a href="our-retrofitting-workshop.html">Retrofitting Workshop</a></li>
+            <li><a href="vvi-store.html">VVI Store</a></li>
+            <li><a href="retrofitting-options.html">Retrofitting Options</a></li>
+            <li><a href="benefits.html">Benefits</a></li>
+            <li><a href="solar-ev-charger-2-wheelers.html">Solar Charger (2W)</a></li>
+            <li><a href="solar-ev-charger-3-wheelers.html">Solar Charger (3W)</a></li>
+            <li><a href="solar-ev-charger-4-wheelers.html">Solar Charger (4W)</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4 - Solar Services -->
+    <div class="footer-col">
+      <h3>Solar Services</h3>
+      <ul>
+       <li><a href="SOLAR PV POWERGEN-SMALL-DOM.html">SOLAR PV POWERGEN-SMALL-DOM</a></li>
+            <li><a href="SOLAR PV POWERGEN-MIDSIZE.html">SOLAR PV POWERGEN-MIDSIZE</a></li>
+            <li><a href="SOLAR PV POWERGEN-LARGESIZE.html">SOLAR PV POWERGEN-LARGESIZE</a></li>
+            <li><a href="SOLAR PV PUMPSET.html">SOLAR PV PUMPSET</a></li>
+            <li><a href="SOLAR STREET LIGHTING.html">SOLAR STREET LIGHTING</a></li>
+            <li><a href="SOLAR EV CHARGING.html">SOLAR EV CHARGING</a></li>
+            <li><a href="SOLAR PV POWER PACKS.html">SOLAR PV POWER PACKS</a></li>
+      </ul>
+    </div>
+
+  </div>
+ 
+  <footer class="site-footer">
+  <div class="footer-socials">
+    <a href="https://www.facebook.com/ELECTRICVEHICLECONVERSION" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+    <!-- <a href="" class="social-icon"><i class="fab fa-x-twitter"></i></a> -->
+    <a href="https://www.youtube.com/@vidyuthvaahanindia" class="social-icon"><i class="fab fa-youtube"></i></a>
+    <!-- <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a> -->
+    <a href="" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+  </div>
+
+  <div class="footer-links">
+    <a href="faqs.html">FAQ's</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="T&C.html">Terms & Conditions</a>
+    <a href="disclaimer.html">Disclaimer</a>
+  </div>
+  <!-- Bottom Line -->
+  <div class="footer-bottom">
+    <span class="copyright">Copyright © 2026</span>
+    <span class="divider"><a href="home.html" > Vidyuth Vaahan India</a></span>
+    <span class="disclaimer">Designed and Developed by <a href="https://www.digiworq.com/"> Digiworq</a></span>
+  </div>
+</footer>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</footer>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</footer>
+  <script>
+  function filterGallery(cat, btn) {
+    let imgs = document.querySelectorAll(".gallery-grid img");
+    let buttons = document.querySelectorAll(".filter-btn");
+
+    // remove active class from all buttons
+    buttons.forEach(button => button.classList.remove("active"));
+
+    // add active class to clicked button
+    btn.classList.add("active");
+
+    // filter images
+    imgs.forEach(img => {
+      if (cat === "all" || img.getAttribute("data-cat") === cat) {
+        img.style.display = "block";
+      } else {
+        img.style.display = "none";
+      }
+    });
+  }
+</script>
+<style>
+.prev-btn,
+.next-btn {
+  font-size: 40px;
+  color: white;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  padding: 15px;
+  user-select: none;
+}
+
+.prev-btn {
+  left: 20px;
+}
+
+.next-btn {
+  right: 20px;
+}
+</style>
+
+<script>
+let images = document.querySelectorAll(".gallery-grid img");
+let currentIndex = 0;
+
+function getVisibleImages() {
+  return Array.from(document.querySelectorAll(".gallery-grid img"))
+    .filter(img => img.style.display !== "none");
+}
+
+function openLightbox(src) {
+  document.getElementById("lightbox").style.display = "flex";
+
+  images = getVisibleImages();
+  currentIndex = images.findIndex(img => img.src.includes(src));
+
+  document.getElementById("lightboxImg").src = images[currentIndex].src;
+}
+
+function closeLightbox() {
+  document.getElementById("lightbox").style.display = "none";
+}
+
+function nextImage() {
+  images = getVisibleImages();
+  currentIndex = (currentIndex + 1) % images.length;
+  document.getElementById("lightboxImg").src = images[currentIndex].src;
+}
+
+function prevImage() {
+  images = getVisibleImages();
+  currentIndex = (currentIndex - 1 + images.length) % images.length;
+  document.getElementById("lightboxImg").src = images[currentIndex].src;
+}
+</script>
+<style>
+/* 
+   MOBILE RESPONSIVE (≤600px) */
+@media (max-width: 600px) {
+
+  /* HERO SECTION */
+  .hero1 {
+    height: 45vh;
+    padding: 20px;
+  }
+
+  .hero1-content h1 {
+    font-size: 28px;
+  }
+
+  .hero1-content h3 {
+    font-size: 14px;
+  }
+
+  /* FILTER BUTTONS */
+  .gallery-filters {
+    gap: 10px;
+    padding: 0 10px;
+  }
+
+  .filter-btn {
+    padding: 8px 18px;
+    font-size: 13px;
+  }
+
+  /* GALLERY GRID */
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns in mobile */
+    gap: 10px;
+    padding: 20px 10px;
+  }
+
+  .gallery-grid img {
+    height: 120px;
+  }
+
+  /* LIGHTBOX */
+  .lightbox img {
+    max-width: 95%;
+    max-height: 75%;
+  }
+
+  .close-btn {
+    font-size: 30px;
+    top: 15px;
+    right: 20px;
+  }
+
+  .prev-btn,
+  .next-btn {
+    font-size: 30px;
+    padding: 10px;
+    color: white;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+  }
+
+  .prev-btn {
+    left: 10px;
+  }
+
+  .next-btn {
+    right: 10px;
+  }
+
+  /* FOOTER */
+  .footer-container {
+    flex-direction: column;
+    text-align: left;
+    gap: 20px;
+  }
+
+  .footer-col ul {
+    padding: 0;
+  }
+
+}
+</style>
+
+
+<!-- Scroll To Top Button -->
+<button id="scrollTopBtn">
+  &#9650;
+</button>
+<script src="script.js"></script>
+</body>
+
+</html>

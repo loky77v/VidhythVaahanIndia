@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f4f6f8;
+  color: #333;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 60px;
+  background: #004d40;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header .logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.header nav a {
+  color: #fff;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+.header nav a:hover {
+  opacity: 0.7;
+}
+
+/* Hero */
+.hero {
+  height: 85vh;
+  background: linear-gradient(
+      rgba(0, 77, 64, 0.7),
+      rgba(0, 77, 64, 0.7)
+    ),
+    url("images/solar-charger.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  padding: 0 60px;
+  color: #fff;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  margin-bottom: 16px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 24px;
+}
+
+/* Buttons */
+.btn {
+  background: #ff6f00;
+  color: #fff;
+  padding: 12px 26px;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.btn-secondary {
+  background: #00796b;
+  color: #fff;
+  padding: 10px 22px;
+  text-decoration: none;
+  border-radius: 6px;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+/* Product Section */
+.product {
+  padding: 80px 60px;
+  background: #fff;
+}
+
+.product-container {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+.product-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.product-info h2 {
+  font-size: 32px;
+  margin-bottom: 16px;
+  color: #004d40;
+}
+
+.product-info p {
+  margin-bottom: 16px;
+  line-height: 1.6;
+}
+
+.product-info ul {
+  list-style: none;
+}
+
+.product-info ul li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.product-info ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #00796b;
+}
+
+/* Contact */
+.contact {
+  padding: 60px;
+  background: #f1f1f1;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.contact-box {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+/* Footer */
+.footer {
+  background: #263238;
+  color: #ccc;
+  text-align: center;
+  padding: 16px;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .product-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero {
+    height: auto;
+    padding: 80px 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+}
+ 
